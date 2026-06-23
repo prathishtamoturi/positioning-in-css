@@ -1,0 +1,39 @@
+body {
+    background-color: beige;
+    font-family: Arial;
+    padding-top: 50px;
+}
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgb(244, 146, 146);
+    color: white;
+    padding: 10px;
+}
+.sticky-title {
+    position: sticky;
+    top: 40px;
+    background-color: lightyellow;
+    padding: 10px;
+    font-size: 24px;
+}
+.animal-card {
+    position: relative;
+    border: 2px solid rgb(242, 136, 136);
+    padding: 15px;
+    margin: 20px;
+    background-color: white;
+}
+.badge {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: rgb(245, 245, 134);
+    color: black;
+    padding: 5px;
+}
+p {
+    position: static;
+}
